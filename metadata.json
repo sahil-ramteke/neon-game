@@ -1,0 +1,6 @@
+{
+  "name": "Neon Baseball Pong",
+  "description": "A fully playable retro 1980s Pong-style game featuring neon baseball bats as paddles set against a pixel-art New York City street at night.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
